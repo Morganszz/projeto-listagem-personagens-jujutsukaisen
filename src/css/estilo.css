@@ -1,0 +1,353 @@
+body{
+    font-family: quicksand, sans-serif;
+    max-width: 1280px;
+    margin: 0 auto;
+    background-color: #9fd9ff;
+    color: #3C5A99;
+}
+
+body.modo-escuro{
+    background-color: #0D0D0D;
+    color: #0D0D0D;
+}
+
+.modo-escuro .cartao-personagem{
+    background-color: oklch(38.614% 0.08659 264.19);
+}
+
+header{
+    background-color: oklch(38.614% 0.08659 264.19);
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    
+}
+
+header .logo{
+    width: 200px;
+    transition: 0.2s ease-in-out;
+}
+
+header .imagem-botao{
+    width: 50px;
+    transition: 0.2s ease-in-out;
+}
+
+header #botao-alterar-tema{
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+header .logo:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+header .imagem-botao:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+main .cartao-personagem:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+
+}
+
+main{
+    padding: 30px;
+}
+
+.listagem-personagens{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.cartao-personagem{
+    background-color: rgb(147, 171, 223);
+    width: 200px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    border-radius: 15px;
+    transition: 0.2s ease-in-out;
+    margin-top: 40px;
+}
+
+main .cartao-personagem:hover{
+    background-color: rgb(197, 215, 255);
+}
+
+.imagem-personagem{
+    width: 120%;
+}
+
+.imagem-gojo {
+    width: 91.5%;
+}
+
+.imagem-maki{
+    width: 100%;
+}
+
+.imagem-megumi{
+    width: 90%;
+}
+
+.imagem-nobara{
+    width: 110%;
+}
+
+.imagem-geto{
+    width: 91.5%;
+}
+
+.imagem-yuji{
+    width: 120%;
+    padding:6px;
+}
+
+.imagem-shoko{
+    width: 100%;
+}
+
+.imagem-zenin{
+    width: 110%;
+    padding:6px;
+}
+
+main .informacoes-personagem {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid #3C5A99;
+    border-radius: 10px;
+}
+
+main .informacoes-personagem span{
+    background-color: rgb(218, 218, 218);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+main .cartao-personagem .atributos{
+    background-color: rgb(218, 218, 218);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.age {
+    background-color: rgb(120, 190, 255);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.height {
+    background-color: rgb(249, 255, 171);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.born {
+    background-color: rgb(164, 255, 156);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.aliveordead {
+    background-color: rgb(220, 147, 253);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+main .descricao-personagem{
+    max-height: 80px;
+    overflow-y: scroll;
+    font-size: 15px;
+    padding-right: 10px;
+    padding-top: 3.5px;
+}
+
+body{
+    font-family: quicksand, sans-serif;
+    max-width: 1280px;
+    margin: 0 auto;
+    background-color: #9fd9ff;
+    color: #3C5A99;
+}
+
+body.modo-escuro{
+    background-color: #0D0D0D;
+    color: #0D0D0D;
+}
+
+.modo-escuro .cartao-personagem{
+    background-color: oklch(38.614% 0.08659 264.19);
+}
+
+header{
+    background-color: oklch(38.614% 0.08659 264.19);
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    
+}
+
+header .logo{
+    width: 200px;
+    transition: 0.2s ease-in-out;
+}
+
+header .imagem-botao{
+    width: 50px;
+    transition: 0.2s ease-in-out;
+}
+
+header #botao-alterar-tema{
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+header .logo:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+header .imagem-botao:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+main .cartao-personagem:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+
+}
+
+main{
+    padding: 30px;
+}
+
+.listagem-personagens{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.cartao-personagem{
+    background-color: rgb(147, 171, 223);
+    width: 200px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    border-radius: 15px;
+    transition: 0.2s ease-in-out;
+    margin-top: 40px;
+}
+
+main .cartao-personagem:hover{
+    background-color: rgb(197, 215, 255);
+}
+
+.imagem-personagem{
+    width: 120%;
+}
+
+.imagem-gojo {
+    width: 91.5%;
+}
+
+.imagem-maki{
+    width: 100%;
+}
+
+.imagem-megumi{
+    width: 90%;
+}
+
+.imagem-nobara{
+    width: 110%;
+}
+
+.imagem-geto{
+    width: 91.5%;
+}
+
+.imagem-yuji{
+    width: 120%;
+    padding:6px;
+}
+
+.imagem-shoko{
+    width: 100%;
+}
+
+.imagem-zenin{
+    width: 110%;
+    padding:6px;
+}
+
+main .informacoes-personagem {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid #3C5A99;
+    border-radius: 10px;
+}
+
+main .informacoes-personagem span{
+    background-color: rgb(218, 218, 218);
+    padding: 5px;
+    border-radius: 10px;
+}
+
+main .cartao-personagem .atributos{
+    background-color: rgb(218, 218, 218);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.age {
+    background-color: rgb(120, 190, 255);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.height {
+    background-color: rgb(249, 255, 171);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.born {
+    background-color: rgb(164, 255, 156);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.aliveordead {
+    background-color: rgb(220, 147, 253);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+main .descricao-personagem{
+    max-height: 80px;
+    overflow-y: scroll;
+    font-size: 15px;
+    padding-right: 10px;
+    padding-top: 3.5px;
+}
